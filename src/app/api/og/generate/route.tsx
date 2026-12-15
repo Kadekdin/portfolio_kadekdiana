@@ -4,7 +4,9 @@ import { baseURL, person } from "@/resources";
 export const runtime = "nodejs";
 
 export async function GET(request: Request) {
+  // biome-ignore lint/style/useConst: <explanation>
   let url = new URL(request.url);
+  // biome-ignore lint/style/useConst: <explanation>
   let title = url.searchParams.get("title") || "Portfolio";
 
   async function loadGoogleFont(font: string) {
@@ -14,7 +16,7 @@ export async function GET(request: Request) {
 
     if (resource) {
       const response = await fetch(resource[1]);
-      if (response.status == 200) {
+      if (response.status === 200) {
         return await response.arrayBuffer();
       }
     }
@@ -62,6 +64,7 @@ export async function GET(request: Request) {
             gap: "5rem",
           }}
         >
+          {/* biome-ignore lint/a11y/useAltText: <explanation> */}
           <img
             src={baseURL + person.avatar}
             style={{

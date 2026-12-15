@@ -1,4 +1,6 @@
+// biome-ignore lint/style/useNodejsImportProtocol: <explanation>
 import fs from "fs";
+// biome-ignore lint/style/useNodejsImportProtocol: <explanation>
 import path from "path";
 import matter from "gray-matter";
 

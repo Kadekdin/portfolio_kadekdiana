@@ -14,7 +14,7 @@ import { Fragment } from "react";
 const person: Person = {
   firstName: "Kadek Diana Angelika",
   lastName: "Prasanti",
-  name: `Kadek Diana Angelika Prasanti`,
+  name: "Kadek Diana Angelika Prasanti",
   role: "Graphic Designer | UI/UX Designer",
   avatar: "/images/avt.JPG",
   email: "dianaprasnti@gmail.com",
@@ -66,7 +66,7 @@ const social: Social = [
 
 const home: Home = {
   path: "/",
-  image: "/images/og/home.jpg",
+  image: "/images/avt.JPG",
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
@@ -247,7 +247,7 @@ const about: About = {
         ),
       },
       {
-        name: "Harapan Christian Senior High School",
+        name: "SMA Kristen Harapan",
         description: (
           <>
             I am a graduate of the{" "}

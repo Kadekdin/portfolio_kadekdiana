@@ -101,6 +101,7 @@ export default function About() {
             {person.languages && person.languages.length > 0 && (
               <Row wrap gap="8">
                 {person.languages.map((language, index) => (
+                  // biome-ignore lint/suspicious/noArrayIndexKey: <explanation>
                   <Tag key={index} size="l">
                     {language}
                   </Tag>
@@ -273,6 +274,7 @@ export default function About() {
                       >
                         {experience.images.map((image, index) => (
                           <Row
+                            // biome-ignore lint/suspicious/noArrayIndexKey: <explanation>
                             key={index}
                             border="neutral-medium"
                             radius="m"
@@ -340,7 +342,14 @@ export default function About() {
               </Heading>
               <Column fillWidth gap="l">
                 {about.technical.skills.map((skill, index) => (
-                  <Column key={`${skill}-${index}`} fillWidth gap="4">
+                  <Column
+                    key={`${skill}-${
+                      // biome-ignore lint/suspicious/noArrayIndexKey: <explanation>
+                      index
+                    }`}
+                    fillWidth
+                    gap="4"
+                  >
                     <Text id={skill.title} variant="heading-strong-l">
                       {skill.title}
                     </Text>
@@ -364,6 +373,7 @@ export default function About() {
                       <Row fillWidth paddingTop="m" gap="12" wrap>
                         {skill.images.map((image, index) => (
                           <Row
+                            // biome-ignore lint/suspicious/noArrayIndexKey: <explanation>
                             key={index}
                             border="neutral-medium"
                             radius="m"
@@ -371,6 +381,7 @@ export default function About() {
                             height={image.height}
                           >
                             {image.src.endsWith(".mp4") ? (
+                              // biome-ignore lint/a11y/useMediaCaption: <explanation>
                               <video
                                 controls
                                 preload="metadata"
